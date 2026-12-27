@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Ahmed Salah 👋
 
-<!--
-**ahmedsalahghareeb101/ahmedsalahghareeb101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity student (Level 3) · Aspiring SOC Analyst · Mobile & Web Developer**
 
-Here are some ideas to get you started:
+I study at Alexandria National University (CGPA 3.8). I'm interested in security operations, and I also build mobile and web apps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- **Languages:** Java, Python, R, SQL
+- **Security & Infrastructure:** Linux basics, Networking (CCNA basics)
+- **Development:** Full Stack Development, Mobile & Web Apps
+
+## 💼 Internships
+
+- **CIB, Gen AI Internship** (Jul 2026): prompt engineering, AI-assisted workflow automation, responsible AI use
+- **Alexandria Electricity Distribution Company, IT Internship** (15 Aug – 3 Sep 2026, 90 hours): network monitoring, troubleshooting, system administration support
+
+## 🚀 Projects
+
+- **[Portfolio Website](https://github.com/ahmedsalahghareeb101/Ghareeb):** bilingual (English/Arabic) portfolio page (HTML, CSS, JavaScript)
+
+## 🎓 Certifications
+
+- **arcX:** Cyber Threat Intelligence 101, Foundation Level Threat Intelligence Analyst (Sep 2026)
+- **Cisco Networking Academy:** Networking Basics (Sep 2026)
+- **Cisco Networking Academy:** Introduction to Cybersecurity (Aug 2026)
+- **Red Team Leaders:** [Certified Cybersecurity Educator Professional (CCEP)](https://courses.redteamleaders.com/exam-completion/f1b84742468ef3b6) (Apr 2026)
+
+## 📫 Contact
+
+- [LinkedIn](https://www.linkedin.com/in/ahmed-ghareeb-5a49b7324)
+- Ahmed.Salah.Ghareeb101@gmail.com
