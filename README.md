@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:2dd4bf&height=200&section=header&text=Ahmed%20Salah&fontColor=ffffff&fontSize=50&animation=fadeIn" width="100%" alt="Ahmed Salah">
 
-# Hi, I'm Ahmed Salah 👋
+# Hi, I'm Ahmed Salah Ghareeb 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=14B8A6&center=true&vCenter=true&width=600&lines=Cybersecurity%20Student%20%28Level%203%29;Aspiring%20SOC%20Analyst;Mobile%20%26%20Web%20Developer" alt="Cybersecurity student, aspiring SOC analyst, mobile and web developer">
 
