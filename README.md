@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:2dd4bf&height=200&section=header&text=Ahmed%20Salah&fontColor=ffffff&fontSize=50&animation=fadeIn" width="100%" alt="Ahmed Salah">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:2dd4bf&height=200&section=header&text=Ahmed%20Salah&fontColor=ffffff&fontSize=50&animation=fadeIn" width="100%" alt="Ahmed Salah Ghareeb">
 
 # Hi, I'm Ahmed Salah Ghareeb 👋
 
