@@ -6,7 +6,7 @@ I study at Alexandria National University (CGPA 3.8). I'm interested in security
 
 ## 🛠️ Skills
 
-- **Languages:** Java, Python, R, SQL
+- **Languages:** Java, Python, JavaScript, R, SQL
 - **Security & Infrastructure:** Linux basics, Networking (CCNA basics)
 - **Development:** Full Stack Development, Mobile & Web Apps
 
@@ -17,6 +17,7 @@ I study at Alexandria National University (CGPA 3.8). I'm interested in security
 
 ## 🚀 Projects
 
+- **[Fawateery QR](https://github.com/ahmedsalahghareeb101/fawateer):** Arabic invoicing and point-of-sale system with QR support (Python, FastAPI, SQLite, JavaScript)
 - **[Portfolio Website](https://github.com/ahmedsalahghareeb101/Ghareeb):** bilingual (English/Arabic) portfolio page (HTML, CSS, JavaScript)
 
 ## 🎓 Certifications
