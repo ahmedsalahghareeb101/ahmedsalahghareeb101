@@ -6,6 +6,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=14B8A6&center=true&vCenter=true&width=600&lines=Cybersecurity%20Student%20%28Level%203%29;Aspiring%20SOC%20Analyst;Mobile%20%26%20Web%20Developer" alt="Cybersecurity student, aspiring SOC analyst, mobile and web developer">
 
+🌐 **Portfolio:** https://ahmedsalahghareeb101.github.io/Ghareeb/
+
 [![Portfolio Website](https://img.shields.io/badge/View%20My%20Portfolio-0f766e?style=for-the-badge)](https://ahmedsalahghareeb101.github.io/Ghareeb/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ahmed-ghareeb-5a49b7324)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Ahmed.Salah.Ghareeb101@gmail.com)
